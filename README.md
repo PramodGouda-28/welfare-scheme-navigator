@@ -29,7 +29,6 @@ It helps users:
 
 ---
 
-## 🛠️ Technology Stack
 
 ## 🛠️ Technology Stack
 
@@ -134,8 +133,6 @@ Welfare-Scheme-Navigator/
 └── requirements.txt
 
 ---
-
-## 🚀 Getting Started
 
 ## 🚀 Getting Started
 
